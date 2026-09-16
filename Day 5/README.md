@@ -1,26 +1,34 @@
 # Day 5: Loops
 
-## Objective 
+## Objective
+
 In this challenge, we're going to use loops to help us do some simple math. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-loops/tutorial) tab to learn more.
 
-## Task 
+## Task
+
 Given an integer, **N**, print its first 10 multiples. Each multiple **N x i** (where **1 <= i <= 10**) should be printed on a new line in the form: `N x i = result`.
 
 ## Input Format
+
 A single integer, **N**.
 
 ## Constraints
+
 - **2 <= N <= 20**
 
 ## Output Format
-Print **10** lines of output; each line  (where ) contains the  of  in the form: 
+
+Print **10** lines of output; each line (where ) contains the of in the form:
 `N x i = result`.
 
 ## Sample Input
+
 ```
 2
 ```
+
 ## Sample Output
+
 ```
 2 x 1 = 2
 2 x 2 = 4

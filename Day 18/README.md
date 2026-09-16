@@ -1,4 +1,5 @@
 # Day 18: Queues and Stacks
+
 Welcome to Day 18! Today we're learning about Stacks and Queues. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-queues-stacks/tutorial) tab for learning materials and an instructional video!
 
 A _palindrome_ is a word, phrase, number, or other sequence of characters which reads the same backwards and forwards. Can you determine if a given string, **_s_**, is a palindrome?
@@ -14,20 +15,26 @@ Write the following declarations and implementations:
 5. A _char dequeueCharacter()_ method that dequeues and returns the first character in the **_queue_** instance variable.
 
 ## Input Format
+
 You _do not_ need to read anything from stdin. The locked stub code in your editor reads a single line containing string **_s_**. It then calls the methods specified above to pass each character to your instance variables.
 
 ## Constraints
+
 - **_s_** is composed of lowercase English letters.
 
 ## Output Format
+
 You are not responsible for printing any output to stdout.  
 If your code is correctly written and **_s_** is a palindrome, the locked stub code will print `The word, s, is a palindrome.`; otherwise, it will print `The word, s, is not a palindrome.`
 
 ## Sample Input
+
 ```
 racecar
 ```
+
 ## Sample Output
+
 ```
 The word, racecar, is a palindrome.
 ```

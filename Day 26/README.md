@@ -1,7 +1,9 @@
 ## Objective
+
 Today's challenge puts your understanding of nested conditional statements to the test. You already have the knowledge to complete this challenge, but check out the [Tutorial](https://www.hackerrank.com/challenges/30-nested-logic/tutorial) tab for a video on testing!
 
 ## Task
+
 Your local library needs your help! Given the expected and actual return dates for a library book, create a program that calculates the fine (if any). The fee structure is as follows:
 
 1. If the book is returned on or before the expected return date, no fine will be charged (i.e.: **_fine_ = 0**).
@@ -15,23 +17,29 @@ The first line contains **3** space-separated integers denoting the respective *
 The second line contains space-separated integers denoting the respective **_day_**, **_month_**, and **_year_** on which the book was _expected_ to be returned (due date).
 
 ## Constraints
+
 - **1 <= _D_ <= 31**
 - **1 <= _M_ <= 12**
 - **1 <= _Y_ <= 3000**
 - **It is guaranteed that the dates will be valid Gregorian calendar dates**
+
 ## Output Format
 
 Print a single integer denoting the library fine for the book received as input.
 
 ## Sample Input
+
 ```
 9 6 2015
 6 6 2015
 ```
+
 ## Sample Output
+
 ```
 45
 ```
+
 ## Explanation
 
 Given the following return dates:  

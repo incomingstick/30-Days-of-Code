@@ -1,8 +1,11 @@
 # Day 2: Operators
-## Objective 
+
+## Objective
+
 In this challenge, you'll work with arithmetic operators. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-operators/tutorial) tab for learning materials and an instructional video!
 
-## Task 
+## Task
+
 Given the _meal price_ (base cost of a meal), _tip percent_ (the percentage of the meal price being added as tip), and _tax percent_ (the percentage of the meal price being added as tax) for a meal, find and print the meal's _total cost_.
 
 **Note:** Be sure to use precise values for your calculations, or you may end up with an incorrectly rounded result!
@@ -19,15 +22,19 @@ The third line has an integer, **_taxPercent_** (the percentage of **_mealCost_*
 Print `The total meal cost is totalCost dollars.`, where **_totalCost_** is the rounded integer result of the entire bill (**_mealCost_** with added tax and tip).
 
 ## Sample Input
+
 ```
 12.00
 20
 8
 ```
+
 ## Sample Output
+
 ```
 The total meal cost is 15 dollars.
 ```
+
 ## Explanation
 
 Given:  
@@ -40,6 +47,7 @@ Calculations:
  **_round_(_totalCost_) = 15**
 
 We round **_totalCost_** to the nearest dollar (integer) and then print our result:
+
 ```
 The total meal cost is 15 dollars.
 ```
